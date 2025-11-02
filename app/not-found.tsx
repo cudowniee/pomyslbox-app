@@ -1,0 +1,1 @@
+export default function NotFound(){ return <div className="card">Nie znaleziono.</div>; }
